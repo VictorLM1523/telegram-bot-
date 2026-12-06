@@ -272,7 +272,6 @@ def cmd_export(msg: types.Message) -> None:
     )
 
 
-
 if __name__ == "__main__":
     init_db()
     log.info("Бот запущен. БД: %s. Админы: %s", DB_PATH, ADMIN_IDS)
